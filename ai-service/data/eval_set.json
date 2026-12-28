@@ -1,0 +1,98 @@
+[
+  {
+    "id": "eval-001",
+    "query": "狗狗拉稀了要紧吗",
+    "expected_ids": ["yez-0141", "yez-0142", "yez-0143"],
+    "original": "宠物期毛孩子腹泻怎么做才合适？",
+    "type": "manual-semantic",
+    "note": "口语化加同义：拉稀约等于腹泻"
+  },
+  {
+    "id": "eval-002",
+    "query": "小猫多大能洗澡",
+    "expected_ids": ["yez-0012", "yez-0013", "yez-0014"],
+    "original": "幼宠期毛孩子洗澡怎么做才合适？",
+    "type": "manual-semantic",
+    "note": "口语化：多大能约等于年龄阶段"
+  },
+  {
+    "id": "eval-003",
+    "query": "优惠券能叠加使用吗",
+    "expected_ids": ["sq-0000"],
+    "original": "平台券和店铺券可以一起用吗？",
+    "type": "manual-semantic",
+    "note": "同义：优惠券约等于券，叠加约等于一起用"
+  },
+  {
+    "id": "eval-004",
+    "query": "买错了能退吗",
+    "expected_ids": ["sh-0000", "sq-0018"],
+    "original": "签收后哪些情形支持七天无理由？",
+    "type": "manual-semantic",
+    "note": "口语化，字面几乎无重叠"
+  },
+  {
+    "id": "eval-005",
+    "query": "下单后什么时候发货",
+    "expected_ids": ["sq-0012", "sz-0000"],
+    "original": "现在下单多久能发货？",
+    "type": "manual-semantic",
+    "note": "同义：什么时候约等于多久"
+  },
+  {
+    "id": "eval-006",
+    "query": "猫粮里有什么营养成分",
+    "expected_ids": ["sp-1002"],
+    "original": "有机低敏猫粮 2.5kg 鱼肉配方的介绍与成分",
+    "type": "manual-semantic",
+    "note": "问法不同：营养成分约等于成分介绍"
+  },
+  {
+    "id": "eval-007",
+    "query": "毛孩子体检要查哪些项目",
+    "expected_ids": ["yez-0147", "yez-0148", "yez-0149", "yez-0249"],
+    "original": "宠物期毛孩子体检怎么做才合适？",
+    "type": "manual-semantic",
+    "note": "口语化：查哪些项目约等于怎么做"
+  },
+  {
+    "id": "eval-008",
+    "query": "猫咪一直咳怎么办",
+    "expected_ids": ["yez-0240", "yez-0241", "yez-0242"],
+    "original": "幼宠期毛孩子咳嗽怎么做才合适？",
+    "type": "manual-semantic",
+    "note": "口语化：咳约等于咳嗽"
+  },
+  {
+    "id": "eval-009",
+    "query": "发票怎么开",
+    "expected_ids": ["sq-0015", "sq-0016", "sq-0017"],
+    "original": "电子普通发票怎么开？",
+    "type": "manual-semantic",
+    "note": "省略限定词"
+  },
+  {
+    "id": "eval-010",
+    "query": "怎么训练狗狗上厕所",
+    "expected_ids": ["yez-0180", "yez-0181", "yez-0182"],
+    "original": "幼宠期毛孩子如厕训练怎么做才合适？",
+    "type": "manual-semantic",
+    "note": "同义：上厕所约等于如厕"
+  },
+  {
+    "id": "eval-011",
+    "query": "皮肤痒起红点怎么处理",
+    "expected_ids": ["yez-0060", "yez-0061", "yez-0062"],
+    "original": "幼宠期毛孩子皮肤敏感怎么做才合适？",
+    "type": "manual-semantic",
+    "note": "症状描述约等于专业术语"
+  },
+  {
+    "id": "eval-012",
+    "query": "疫苗要打几针",
+    "expected_ids": ["yez-0036", "yez-0037", "yez-0038"],
+    "original": "幼宠期毛孩子疫苗接种怎么做才合适？",
+    "type": "manual-semantic",
+    "note": "口语化：打几针约等于接种"
+  }
+]

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>萌宠优选 · 演示控制台</title>
+<style>:root{--brand:#e09b00;--brand-2:#ffc93c;--brand-soft:#fff8e1;--brand-line:#ffe7a8;--line:#f0e9d8;--text-1:#3d3320;--text-2:#8a7a55;--text-3:#b9a97c;--bar-h:58px}*{margin:0;padding:0;box-sizing:border-box}body,html{height:100%}body{font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;background:#faf7ea;color:var(--text-1);display:flex;flex-direction:column;overflow:hidden;-webkit-font-smoothing:antialiased}button{font-family:inherit}.shell-bar{height:var(--bar-h);flex-shrink:0;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:20px;padding:0 18px;position:relative;z-index:20;box-shadow:0 1px 12px rgba(224,155,0,.05)}.sb-left{display:flex;align-items:center;gap:10px;min-width:0}.sb-logo{width:32px;height:32px;border-radius:10px;flex-shrink:0;background:linear-gradient(135deg,#ffd966,var(--brand));display:flex;align-items:center;justify-content:center;font-size:17px;box-shadow:0 3px 9px rgba(224,155,0,.32)}.sb-name{font-size:14.5px;font-weight:600;letter-spacing:.4px;line-height:1.2;white-space:nowrap}.sb-name span{display:block;font-size:9.5px;color:var(--text-3);letter-spacing:1.6px;font-weight:400}.switcher{display:flex;align-items:center;gap:3px;padding:4px;background:#faf7ea;border-radius:11px;margin:0 auto;flex-shrink:0}.sw{height:32px;padding:0 16px;border:none;background:0 0;border-radius:8px;display:flex;align-items:center;gap:7px;font-size:13px;color:var(--text-2);cursor:pointer;transition:all .18s;white-space:nowrap}.sw:hover{color:var(--brand)}.sw.active{background:#fff;color:var(--brand);font-weight:600;box-shadow:0 2px 8px rgba(224,155,0,.13)}.sw i{font-style:normal;font-size:14px;line-height:1}.sb-right{display:flex;align-items:center;gap:8px;flex-shrink:0}.sb-btn{height:32px;padding:0 13px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--text-2);font-size:12.5px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;text-decoration:none;transition:all .16s;white-space:nowrap}.sb-btn:hover{border-color:var(--brand-line);color:var(--brand);background:var(--brand-soft)}.stage{flex:1;position:relative;overflow:hidden;min-height:0;display:flex}.pane{position:relative;min-width:0}.pane-app{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(circle at 18% 12%,rgba(255,208,226,.55),transparent 46%),radial-gradient(circle at 84% 88%,rgba(255,224,236,.7),transparent 50%),linear-gradient(150deg,#fffcf2 0,#fff8e1 55%,#fff3d6 100%)}.pane-app::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(224,155,0,.09) 1px,transparent 1px);background-size:22px 22px;pointer-events:none}.phone-area{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:14px}.phone-scaler{position:relative;flex-shrink:0;transition:width .12s ease,height .12s ease}.phone-scaler::after{content:"";position:absolute;left:6%;right:6%;bottom:-16px;height:24px;background:radial-gradient(ellipse at center,rgba(224,155,0,.16),transparent 72%);border-radius:50%;pointer-events:none}#appFrame{width:390px;height:844px;border:0;display:block;transform-origin:top left;border-radius:44px;background:#fff;box-shadow:0 24px 60px rgba(224,155,0,.22),0 3px 10px rgba(224,155,0,.12)}.phone-meta{font-size:11.5px;color:#b9a97c;letter-spacing:.4px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:4px 13px;backdrop-filter:blur(6px);position:relative;z-index:1}.pane-admin{flex:1;background:#fff}#adminFrame{width:100%;height:100%;border:0;display:block;background:#f9f5f7}.pane-divider{display:none;width:1px;flex-shrink:0;background:var(--line);position:relative;z-index:2}.pane-tag{display:none;position:absolute;top:12px;z-index:6;font-size:11px;color:var(--brand);background:rgba(255,255,255,.88);border:1px solid var(--brand-line);border-radius:14px;padding:3px 11px;backdrop-filter:blur(4px);pointer-events:none;white-space:nowrap}.pane-app .pane-tag{left:14px}.pane-admin .pane-tag{right:14px;color:#9c6b00;border-color:#f2e3b8}.stage[data-mode=app] .pane-admin,.stage[data-mode=app] .pane-divider{display:none}.stage[data-mode=admin] .pane-app,.stage[data-mode=admin] .pane-divider{display:none}.stage[data-mode=compare] .pane-divider{display:block}.stage[data-mode=compare] .pane-app{flex:0 0 auto;width:clamp(300px,44%,620px)}.stage[data-mode=compare] .pane-tag{display:inline-block}.rotate-tip{display:none;position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(47,39,48,.86);color:#fff;font-size:12px;padding:8px 16px;border-radius:20px;z-index:50;white-space:nowrap}@media (max-width:760px){.shell-bar{gap:10px;padding:0 10px}.sb-name span{display:none}.sb-btn{display:none}.sw{padding:0 10px;font-size:12px}}</style>
+</head>
+<body>
+
+<header class="shell-bar">
+  <div class="sb-left">
+    <div class="sb-logo">🐰</div>
+    <div class="sb-name">萌宠优选<span>DEMO CONSOLE</span></div>
+  </div>
+
+  <div class="switcher">
+    <button class="sw active" data-view="app" onclick="switchView('app')"><i>📱</i>用户端</button>
+    <button class="sw" data-view="admin" onclick="switchView('admin')"><i>🖥️</i>运营端</button>
+    <button class="sw" data-view="compare" onclick="switchView('compare')"><i>🪟</i>左右分屏</button>
+  </div>
+
+  <div class="sb-right">
+    <button class="sb-btn" onclick="reloadFrame()">↻ 刷新</button>
+    <a class="sb-btn" id="openNew" href="pink-ecommerce-app/index.html?embed=1" target="_blank">↗ 新窗口打开</a>
+  </div>
+</header>
+
+<main class="stage" id="stage" data-mode="app">
+
+  <!-- 用户端面板 -->
+  <section class="pane pane-app" id="paneApp">
+    <span class="pane-tag">📱 用户端 App</span>
+    <div class="phone-area">
+      <div class="phone-scaler" id="phoneScaler">
+        <iframe id="appFrame" src="pink-ecommerce-app/index.html?embed=1" title="用户端 App"></iframe>
+      </div>
+      <div class="phone-meta" id="phoneMeta">iPhone · 390 × 844</div>
+    </div>
+  </section>
+
+  <div class="pane-divider"></div>
+
+  <!-- 运营端面板 -->
+  <section class="pane pane-admin" id="paneAdmin">
+    <span class="pane-tag">🖥️ 运营管理端</span>
+    <iframe id="adminFrame" src="admin/admin.html" title="运营管理端"></iframe>
+  </section>
+
+</main>
+
+<div class="rotate-tip" id="rotateTip">窗口较小，已自动等比缩放显示</div>
+
+<script>const FRAME_W=390,FRAME_H=844;let currentView="app";const MODES=["app","admin","compare"];function switchView(e){MODES.includes(e)||(e="app"),currentView=e,document.querySelectorAll(".sw").forEach(t=>{t.classList.toggle("active",t.dataset.view===e)}),document.getElementById("stage").dataset.mode=e,document.getElementById("openNew").href="app"===e?"pink-ecommerce-app/index.html?embed=1":"admin"===e?"admin/admin.html":"console.html?view=compare";try{localStorage.setItem("mb_demo_view",e)}catch(e){}"app"===e||"compare"===e?(requestAnimationFrame(fitApp),setTimeout(fitApp,60)):document.getElementById("rotateTip").style.display="none"}function fitApp(){if("app"!==currentView&&"compare"!==currentView)return;const e=document.getElementById("paneApp"),t=document.getElementById("phoneScaler"),n=document.getElementById("appFrame"),i=document.getElementById("phoneMeta"),r=document.getElementById("rotateTip");if(!e.clientWidth||!e.clientHeight)return;const a="compare"===currentView?28:e.clientWidth<560?24:90,c=Math.max(e.clientWidth-a,180),o=Math.max(e.clientHeight-76,300);let m=Math.min(c/390,o/844);m=Math.min(m,"compare"===currentView?1:1.12),m=Math.max(m,.28),t.style.width=390*m+"px",t.style.height=844*m+"px",n.style.transform=`scale(${m})`,i.textContent=`iPhone · 390 × 844 · ${Math.round(100*m)}%`,r.style.display="app"===currentView&&m<.62?"block":"none"}function reloadFrame(){("compare"===currentView?["appFrame","adminFrame"]:["app"===currentView?"appFrame":"adminFrame"]).forEach(e=>{const t=document.getElementById(e);try{t.contentWindow.location.reload()}catch(e){const n=t.getAttribute("src").split("#")[0];t.setAttribute("src",n)}})}let rzTimer;function onResize(){clearTimeout(rzTimer),rzTimer=setTimeout(()=>{"app"!==currentView&&"compare"!==currentView||fitApp()},80)}window.addEventListener("resize",onResize),window.addEventListener("orientationchange",onResize),document.getElementById("appFrame").addEventListener("load",()=>{"app"!==currentView&&"compare"!==currentView||requestAnimationFrame(fitApp)}),document.addEventListener("keydown",e=>{if("1"===e.key&&switchView("app"),"2"===e.key&&switchView("admin"),"3"===e.key&&switchView("compare"),"ArrowLeft"===e.key||"ArrowRight"===e.key){const t=MODES.indexOf(currentView),n="ArrowRight"===e.key?1:-1;switchView(MODES[(t+n+MODES.length)%MODES.length])}}),function(){const e=new URLSearchParams(location.search).get("view");switchView(MODES.includes(e)?e:"compare"),requestAnimationFrame(fitApp),setTimeout(fitApp,120)}();
+</script>
+</body>
+</html>
